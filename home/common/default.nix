@@ -108,6 +108,7 @@
       # with more details log output
       nix-output-monitor
       nix-tree
+      nh
       # NOTE: could be relevant at some point
       # nix-prefetch-git
       # nix-prefetch-github

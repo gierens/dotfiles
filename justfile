@@ -1,18 +1,18 @@
 rebuild:
     if [ "$(hostname)" == "liara" ]; then \
-        sudo nixos-rebuild switch --impure; \
+        nh os switch --impure; \
     else \
-        sudo nixos-rebuild switch; \
+        nh os switch; \
     fi
 
 update:
     nix flake update
 
 list-generations:
-    sudo nix-env --list-generations --profile /nix/var/nix/profiles/system
+    nh os info
 
 collect-garbage:
-    sudo nix-collect-garbage --delete-older-than 30d
+    nh clean --keep-since 30d
 
 setup:
     sed -i "s/127.0.0.1/$(pass zr1-ip-addr)/g" ./hosts/common/zrepl.nix

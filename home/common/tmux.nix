@@ -6,6 +6,8 @@
     # aggressiveResize = true; -- Disabled to be iTerm-friendly
     baseIndex = 1;
     newSession = true;
+    historyLimit = 1000000;
+    mouse = true;
     # Stop tmux+escape craziness.
     escapeTime = 0;
     # Force tmux to use /tmp for sockets (WSL2 compat)

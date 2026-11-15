@@ -136,7 +136,8 @@
       ethtool
       pciutils # lspci
       usbutils # lsusb
-      ncdu
+      ncdu # du tui
+      dust # du alternative
       smartmontools
       dmidecode
       msr-tools
@@ -253,7 +254,6 @@
       # - zoxide # cd alternative
       # - zellij  # tmux alternative
       # - gitui # git tui
-      # - du-dust # du alternative
       # - dua # du alternative
       # - yazi # terminal file manager
       # - evil-helix # helix with vim bindings

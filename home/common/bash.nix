@@ -127,6 +127,7 @@
       # TODO: remove this when not needed anymore
       ohg = "cat ~/.zsh_history | grep";
       gitgraph = "git log --graph --oneline --all --decorate";
+      gitdatelog = "git log --pretty=format:'%h%x09%an%x09%ad%x09%s'";
       urldecode = "python3 -c 'import sys, urllib.parse as ul; print(ul.unquote_plus(sys.stdin.read()))'";
       urlencode = "python3 -c 'import sys, urllib.parse as ul; print(ul.quote_plus(sys.stdin.read()))'";
       recmd5 = "/home/sandro/projects/recmd5/recmd5.sh";
